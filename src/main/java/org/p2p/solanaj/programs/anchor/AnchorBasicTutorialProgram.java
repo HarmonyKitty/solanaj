@@ -47,13 +47,13 @@ public class AnchorBasicTutorialProgram extends Program {
      */
     private static byte[] encodeInitializeData() {
         MessageDigest digest = null;
-        byte[] encodedhash = null;
+        byte[] encodedHash = null;
         int sigHashStart = 0;
         int sigHashEnd = 8;
 
         try {
             digest = MessageDigest.getInstance("SHA-256");
-            encodedhash = Arrays.copyOfRange(
+            encodedHash = Arrays.copyOfRange(
                     digest.digest(
                             FUNCTION_NAMESPACE.getBytes(
                                     StandardCharsets.UTF_8
@@ -66,7 +66,7 @@ public class AnchorBasicTutorialProgram extends Program {
             e.printStackTrace();
         }
 
-        return encodedhash;
+        return encodedHash;
     }
 
 
