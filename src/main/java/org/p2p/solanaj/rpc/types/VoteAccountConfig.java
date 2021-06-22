@@ -10,5 +10,5 @@ import lombok.Setter;
 @AllArgsConstructor
 public class VoteAccountConfig {
     @Json(name = "votePubkey")
-    private  String votePubkey;
+    private String votePubkey;
 }
